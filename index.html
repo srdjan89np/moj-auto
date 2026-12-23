@@ -29,7 +29,12 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 article .ph{height:440px;background:#2A3341;border-radius:34px 34px 0 0;padding-bottom:0}article .ph img{border-radius:25px 25px 0 0}
 .pr{background:#F4F6F9;color:#151A22}.pr .w{padding-block:72px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
 .pr p,.pr ol{margin:16px 0 0;font-size:19px}.pr ol{padding-left:1.2em}.pr li{margin-bottom:8px}
-footer{padding:32px 0;color:#C3CCD8;font-size:16px}footer .w{display:flex;flex-wrap:wrap;gap:4px 28px}footer a{color:#FFB070;min-height:44px;display:flex;align-items:center}footer span{min-height:44px;display:flex;align-items:center}
+footer{background:#0C1016;color:#B4BECC;font-size:16px;padding:48px 0 28px}
+.ft{display:flex;justify-content:space-between;align-items:flex-start;gap:32px 56px;flex-wrap:wrap}
+.br{display:flex;gap:16px;align-items:center}.br img{width:56px;height:56px}.br b{display:block;font:700 28px/1.1 "Barlow Condensed",Barlow,sans-serif;color:#F4F6F9}
+footer nav{display:flex;flex-wrap:wrap;gap:0 28px}footer nav a{color:#F4F6F9;font-weight:500;text-decoration:none;min-height:44px;display:flex;align-items:center}footer nav a:hover{color:#FFB070;text-decoration:underline}
+.cp{margin-top:32px;padding-top:20px;border-top:1px solid #2A3341;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 28px;font-size:15px}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:40px}.hero .ph{display:none}.g,.pr .w{grid-template-columns:minmax(0,1fr)}.g{gap:56px}article .ph{height:380px;width:min(100%,330px)}.f{padding-block:64px}.l>p{font-size:20px}}
 </style></head><body>
 <header class="hero"><div class="w"><div class="l"><h1>Moj auto</h1><p>Kad ističe registracija, koliko auto stvarno troši i koliko te košta. Sve na telefonu, bez naloga i bez interneta.</p><div class="b"><a href="Moj_auto.apk" download>Preuzmi APK</a></div><p class="s">Verzija 1.2, besplatno, za Android 6 i noviji. Podaci na slikama su primer.</p><div class="car"><svg viewBox="0 0 350 156" aria-hidden="true" style="display:block;width:100%">
@@ -42,11 +47,13 @@ footer{padding:32px 0;color:#C3CCD8;font-size:16px}footer .w{display:flex;flex-w
 <path d="M112 112h116v10H112z" fill="#0C1016"/>
 <path d="M284 71c18 4 28 10 32 20-14 1-26-5-32-20z" fill="#FFF3D6"/><path d="M34 70l17 2c3 6 2 13-1 17H30z" fill="#A81C16"/>
 <circle cx="82" cy="122" r="30" fill="#0C1016"/><circle cx="82" cy="122" r="18" fill="#C9D1DC"/><path d="M82 106v32M66 122h32M71 111l22 22M93 111l-22 22" stroke="#6C788A" stroke-width="3"/><circle cx="82" cy="122" r="5" fill="#0C1016"/><circle cx="262" cy="122" r="30" fill="#0C1016"/><circle cx="262" cy="122" r="18" fill="#C9D1DC"/><path d="M262 106v32M246 122h32M251 111l22 22M273 111l-22 22" stroke="#6C788A" stroke-width="3"/><circle cx="262" cy="122" r="5" fill="#0C1016"/></svg></div></div><div class="ph"><img src="slike/auto.png" alt="Početni ekran: kilometraža, rokovi za registraciju i servis" width="780" height="1600"></div></div><div class="road"></div></header>
-<main><section class="f w"><h2>Tri stvari koje se lako zaborave</h2><div class="g">
+<main><section class="f w" id="mogucnosti"><h2>Tri stvari koje se lako zaborave</h2><div class="g">
 <article><div class="ph"><img src="slike/podsetnici.png" alt="Ekran sa podsetnicima" width="780" height="1600" loading="lazy"></div><div><h3>Rokovi</h3><p>Registracija, servis i gume, po datumu ili po kilometraži. Aplikacija proceni kad ćeš stići do servisa prema tome koliko voziš, i obavesti te na vreme.</p></div></article>
 <article><div class="ph"><img src="slike/gorivo.png" alt="Ekran sa potrošnjom goriva" width="780" height="1600" loading="lazy"></div><div><h3>Potrošnja</h3><p>Upišeš litre, iznos i kilometražu. Od punog do punog rezervoara dobijaš tačnu potrošnju na 100 km i cenu goriva po kilometru.</p></div></article>
 <article><div class="ph"><img src="slike/troskovi.png" alt="Ekran sa troškovima po vrsti" width="780" height="1600" loading="lazy"></div><div><h3>Troškovi</h3><p>Servis, gume, parking, putarina i gorivo na jednom mestu, sa zbirom za celu godinu i po vrsti.</p></div></article>
 </div></section>
-<section class="pr"><div class="w"><div><h2>Podaci ostaju kod tebe</h2><p>Aplikacija nema dozvolu za internet, pa ne može ništa da pošalje. Kad menjaš telefon, sačuvaš kopiju u jedan fajl i vratiš je na novom.</p></div><div><h2>Instalacija</h2><ol><li>Preuzmi Moj_auto.apk na telefon i otvori ga.</li><li>Dozvoli instalaciju iz tog izvora kad Android pita.</li><li>Upiši kilometražu i datum isteka registracije.</li></ol></div></div></section></main>
-<footer><div class="w"><span>Srđan Stojnić</span></div></footer>
+<section class="pr"><div class="w"><div id="privatnost"><h2>Podaci ostaju kod tebe</h2><p>Aplikacija nema dozvolu za internet, pa ne može ništa da pošalje. Kad menjaš telefon, sačuvaš kopiju u jedan fajl i vratiš je na novom.</p></div><div id="instalacija"><h2>Instalacija</h2><ol><li>Preuzmi Moj_auto.apk na telefon i otvori ga.</li><li>Dozvoli instalaciju iz tog izvora kad Android pita.</li><li>Upiši kilometražu i datum isteka registracije.</li></ol></div></div></section></main>
+<footer><div class="w"><div class="ft"><div class="br"><img src="slike/ikona.png" alt="" width="56" height="56"><div><b>Moj auto</b>Rokovi, gorivo i troškovi na jednom mestu</div></div>
+<nav aria-label="Podnožje"><a href="#mogucnosti">Mogućnosti</a><a href="#privatnost">Privatnost</a><a href="#instalacija">Instalacija</a><a href="Moj_auto.apk" download>Preuzmi APK</a></nav></div>
+<div class="cp"><span>© 2026 Srđan Stojnić. Sva prava zadržana.</span><span>Verzija 1.2 za Android 6 i noviji</span></div></div></footer>
 </body></html>
