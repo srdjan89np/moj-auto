@@ -1,9 +1,9 @@
 # Moj auto
 
-Android aplikacija za kilometražu, gorivo, troškove i podsetnike za auto. Bez naloga i bez interneta.
+Android aplikacija za kilometražu, gorivo, troškove i podsetnike i servisnu knjigu za auto. Bez naloga i bez interneta.
 
 ![Moj auto](slike/promo.png)
 
-**[Stranica aplikacije](https://srdjan89np.github.io/moj-auto/)** · **[Preuzmi APK 1.2](https://github.com/srdjan89np/moj-auto/raw/main/Moj_auto.apk)** (Android 6 ili noviji)
+**[Stranica aplikacije](https://srdjan89np.github.io/moj-auto/)** · **[Preuzmi APK 1.3](https://github.com/srdjan89np/moj-auto/raw/main/Moj_auto.apk)** (Android 6 ili noviji)
 
 Font: Barlow, SIL Open Font License (`fonts/OFL.txt`).
